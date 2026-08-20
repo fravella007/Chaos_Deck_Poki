@@ -1,0 +1,7 @@
+{
+  "id": "web-db-user",
+  "name": "CHAOS DECK",
+  "description": "Full-stack multiplayer card game template for CHAOS DECK",
+  "capabilities": ["server", "db", "user"],
+  "projectName": "chaos-deck"
+}

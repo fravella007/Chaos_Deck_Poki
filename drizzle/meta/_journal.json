@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786646272420,
+      "tag": "0000_volatile_invisible_woman",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786647594643,
+      "tag": "0001_busy_hulk",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786827817431,
+      "tag": "0002_steady_paibok",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1786835699266,
+      "tag": "0003_purple_manta",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1786837331390,
+      "tag": "0004_serious_thunderbolts",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1786894192077,
+      "tag": "0005_chaos_deck_cleanup",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1786898797530,
+      "tag": "0006_peaceful_maggott",
+      "breakpoints": true
+    }
+  ]
+}

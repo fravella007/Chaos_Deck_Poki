@@ -1,0 +1,1 @@
+ALTER TABLE `players` ADD `isReady` boolean DEFAULT false NOT NULL;
